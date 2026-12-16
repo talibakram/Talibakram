@@ -101,7 +101,7 @@ Having completed the **IBM Full Stack Software Developer Professional Certificat
 
 <p align="center">
   <a href="https://github.com/talibakram">
-    <img src="https://img.shields.io/github/commit-activity/m/talibakram?style=for-the-badge&color=00FF9D&label=Monthly%20Commits" alt="Monthly Commits" />
+    <img src="https://img.shields.io/github/commit-activity/y/talibakram?style=for-the-badge&color=00FF9D&label=Yearly%20Commits" alt="Yearly Commits" />
   </a>
   <a href="https://github.com/talibakram?tab=repositories">
     <img src="https://img.shields.io/github/stars/talibakram?style=for-the-badge&color=36BCF7&label=Total%20Stars" alt="Total Stars" />
