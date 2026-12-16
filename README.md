@@ -100,7 +100,15 @@ Having completed the **IBM Full Stack Software Developer Professional Certificat
 ### 📊 GitHub Activity & Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=talibakram&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
+  <a href="https://github.com/talibakram">
+    <img src="https://img.shields.io/github/commit-activity/m/talibakram?style=for-the-badge&color=00FF9D&label=Monthly%20Commits" alt="Monthly Commits" />
+  </a>
+  <a href="https://github.com/talibakram?tab=repositories">
+    <img src="https://img.shields.io/github/stars/talibakram?style=for-the-badge&color=36BCF7&label=Total%20Stars" alt="Total Stars" />
+  </a>
+  <a href="https://github.com/talibakram?tab=followers">
+    <img src="https://img.shields.io/github/followers/talibakram?style=for-the-badge&color=8A2BE2&label=Followers" alt="Followers" />
+  </a>
 </p>
 
 ---
